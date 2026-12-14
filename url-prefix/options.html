@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>URL Prefix - Einstellungen</title>
+  <style>
+    body { font-family: system-ui, sans-serif; padding: 16px; min-width: 400px; }
+    input { width: 100%; box-sizing: border-box; padding: 6px; margin: 8px 0; }
+    #status { color: green; margin-left: 8px; }
+  </style>
+</head>
+<body>
+  <label for="prefix">Text, der nach dem Protokoll (https://) eingefügt wird:</label>
+  <input id="prefix" type="text" placeholder="z.B. proxy.">
+  <button id="save">Speichern</button><span id="status"></span>
+  <script src="options.js"></script>
+</body>
+</html>

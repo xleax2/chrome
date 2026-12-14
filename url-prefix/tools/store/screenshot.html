@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    width: 1280px; height: 800px; overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif; color: #202124;
+    background: linear-gradient(135deg, #e8f0fe 0%, #f8f9fa 100%);
+    padding: 64px 96px;
+  }
+  h1 { font-size: 40px; font-weight: 600; margin-bottom: 12px; }
+  .sub { font-size: 22px; color: #5f6368; margin-bottom: 48px; }
+  .browser {
+    background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,.12);
+    padding: 18px 22px; margin-bottom: 20px; display: flex; align-items: center; gap: 18px;
+  }
+  .label { width: 110px; font-size: 18px; font-weight: 600; color: #5f6368; }
+  .bar {
+    flex: 1; background: #f1f3f4; border-radius: 24px; padding: 12px 22px;
+    font-family: Consolas, monospace; font-size: 24px;
+  }
+  .ins { background: #ffc107; border-radius: 4px; padding: 0 3px; }
+  .btn { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; }
+  .btn.active { background: #e8f0fe; outline: 3px solid #1a73e8; }
+  .btn img { width: 34px; height: 34px; }
+  .arrow { text-align: center; font-size: 36px; color: #1a73e8; margin: -4px 0 16px 128px; width: 40px; }
+  .options {
+    margin-top: 36px; background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,.12);
+    padding: 26px 30px; width: 620px;
+  }
+  .options h2 { font-size: 20px; margin-bottom: 14px; }
+  .options .field { font-size: 17px; margin-bottom: 8px; }
+  .options .input {
+    border: 1px solid #dadce0; border-radius: 6px; padding: 10px 12px;
+    font-family: Consolas, monospace; font-size: 20px; margin-bottom: 14px;
+  }
+  .options .save { display: inline-block; background: #1a73e8; color: #fff; border-radius: 6px; padding: 8px 18px; font-size: 16px; }
+  .options .ok { color: #188038; margin-left: 12px; font-size: 16px; }
+</style>
+</head>
+<body>
+  <h1>Präfix nach dem Protokoll einfügen</h1>
+  <p class="sub">Ein Klick auf den Button ruft die aktuelle Seite mit Ihrem Präfix erneut auf.</p>
+
+  <div class="browser">
+    <span class="label">Vorher</span>
+    <div class="bar">https://example.com/bericht?id=42</div>
+    <div class="btn active"><img src="../../icons/icon48.png" alt=""></div>
+  </div>
+  <div class="arrow">&#8595;</div>
+  <div class="browser">
+    <span class="label">Nachher</span>
+    <div class="bar">https://<span class="ins">proxy.</span>example.com/bericht?id=42</div>
+    <div class="btn"><img src="../../icons/icon48.png" alt=""></div>
+  </div>
+
+  <div class="options">
+    <h2>Einstellungen</h2>
+    <div class="field">Text, der nach dem Protokoll (https://) eingefügt wird:</div>
+    <div class="input">proxy.</div>
+    <span class="save">Speichern</span><span class="ok">Gespeichert.</span>
+  </div>
+</body>
+</html>
